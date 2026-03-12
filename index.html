@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Favorite Stores</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body{
+background:#e9e9e9;
+display:flex;
+justify-content:center;
+padding:20px;
+}
+
+.app{
+width:360px;
+background:white;
+border-radius:4px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* HEADER */
+
+.header{
+background:linear-gradient(135deg,#7b42c3,#a857cc);
+color:white;
+padding:28px 24px 70px 24px;
+position:relative;
+}
+
+.header h1{
+font-size:26px;
+font-weight:700;
+line-height:1.25;
+width:150px;
+}
+
+/* illustration circle */
+
+.illustration{
+position:absolute;
+right:15px;
+top:15px;
+width:150px;
+height:150px;
+background:rgba(0,0,0,0.1);
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:60px;
+}
+
+/* curved bottom */
+
+.header::after{
+content:"";
+position:absolute;
+bottom:-35px;
+left:0;
+width:100%;
+height:70px;
+background:white;
+border-top-left-radius:35px;
+border-top-right-radius:35px;
+}
+
+/* CONTENT */
+
+.content{
+padding:50px 20px 25px 20px;
+}
+
+.subtitle{
+color:#ff6ca8;
+font-weight:600;
+margin-bottom:25px;
+font-size:16px;
+}
+
+/* STORE ITEMS */
+
+.store{
+display:flex;
+align-items:flex-start;
+margin-bottom:22px;
+cursor:pointer;
+padding:6px;
+border-radius:8px;
+transition:background .2s;
+}
+
+.store:hover{
+background:#f4f4f4;
+}
+
+.logo{
+width:48px;
+height:48px;
+border-radius:8px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+font-size:18px;
+margin-right:14px;
+color:white;
+}
+
+/* specific logos */
+
+.amazon{
+background:black;
+font-size:22px;
+}
+
+.ikea{
+background:#0058a3;
+color:#ffd400;
+font-size:12px;
+font-weight:700;
+}
+
+.bewakoof{
+background:#111;
+color:#f7d000;
+font-size:11px;
+}
+
+.flipkart{
+background:white;
+border:2px solid #e2e2e2;
+color:#2874f0;
+font-size:12px;
+}
+
+/* text */
+
+.store-name{
+font-weight:700;
+color:#2e3a46;
+margin-bottom:3px;
+font-size:17px;
+}
+
+.store-desc{
+color:#7c8a96;
+font-size:13px;
+line-height:1.4;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+<div class="header">
+<h1>
+Shop in<br>
+your<br>
+favorite<br>
+stores
+</h1>
+
+<div class="illustration">🏬</div>
+</div>
+
+<div class="content">
+
+<div class="subtitle">
+Select your store with one click
+</div>
+
+<div class="store" onclick="openStore('https://www.amazon.com')">
+<div class="logo amazon">a</div>
+<div>
+<div class="store-name">Amazon</div>
+<div class="store-desc">
+Online Shopping Free Shipping & Cash on Delivery ...
+</div>
+</div>
+</div>
+
+<div class="store" onclick="openStore('https://www.ikea.com')">
+<div class="logo ikea">IKEA</div>
+<div>
+<div class="store-name">IKEA</div>
+<div class="store-desc">
+Explore our furniture & home furnishing range. IKEA is a global leader...
+</div>
+</div>
+</div>
+
+<div class="store" onclick="openStore('https://www.bewakoof.com')">
+<div class="logo bewakoof">Bewakoof</div>
+<div>
+<div class="store-name">Bewakoof</div>
+<div class="store-desc">
+A Lifestyle Fashion Brand That Offers Creative and Distinctive Fashion...
+</div>
+</div>
+</div>
+
+<div class="store" onclick="openStore('https://www.flipkart.com')">
+<div class="logo flipkart">F</div>
+<div>
+<div class="store-name">Flipkart</div>
+<div class="store-desc">
+Wide Range of Genuine Products, Easy Returns, Cash on Delivery...
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function openStore(url){
+window.open(url,"_blank");
+}
+
+</script>
+
+</body>
+</html>
